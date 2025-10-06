@@ -24,7 +24,7 @@ sequelize.sync()
   })
 
   .catch((err) => console.log("Error Connecting database: ", err));
-  
+   
   
   
   app.get('/progress', (req, res) => {
